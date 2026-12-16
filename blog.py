@@ -13,3 +13,5 @@ code = """
 def main_page():
     return code
 app.run(debug=True)
+print("привет")
+print("олово")
